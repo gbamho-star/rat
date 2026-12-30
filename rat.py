@@ -46,7 +46,7 @@ def run_as_admin():
 # CONFIG
 # ============================================================
 
-BOT_TOKEN = "MTUzNjQ0MDEwNjU4NjYwMzU1MA.GYeV81.Hj4XxIDk--Os1ckVBQnHmz7ZWKYVQ_6IZ-bNrQ"
+BOT_TOKEN = "MTUzNjQ0MDEwNjU4NjYwMzU1MA.GFlLCT.dEcNkRXLhHzVryi8oMpMq6biAf2f92oLr0YBfE"
 
 GUILD_ID = 1536111555018629212
 
